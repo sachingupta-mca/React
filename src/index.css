@@ -5,6 +5,17 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+<<<<<<< HEAD
+=======
+
+  text-align: center;
+
+}
+
+.button{
+  margin :10px;
+   background-color: #4CAF50; /* Green */
+>>>>>>> f28fbff7084aa5024310cb8b2f7a731a1cf18d4a
 }
 
 code {

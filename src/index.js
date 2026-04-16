@@ -10,6 +10,10 @@ root.render(
   </React.StrictMode>
 );
 
+<<<<<<< HEAD
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+=======
+
+>>>>>>> f28fbff7084aa5024310cb8b2f7a731a1cf18d4a

@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "forms",
+=======
+  "name": "learn-state",
+>>>>>>> f28fbff7084aa5024310cb8b2f7a731a1cf18d4a
   "version": "0.1.0",
   "private": true,
   "dependencies": {
